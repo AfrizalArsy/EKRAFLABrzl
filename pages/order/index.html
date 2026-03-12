@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+    <link rel="stylesheet" href="/style/reset.css">
+    <link rel="stylesheet" href="/style/main.css">
+    <link rel="stylesheet" href="/style/component.css">
+</head>
+<body>
+<!--navigasi -->
+    <header id="headerUtama" class="site-header"></header>
+<!-- bagian isi -->
+    <main>
+        <div class="container hero-fieldset">
+            <div>
+                <h1>Order Your Product</h1>
+            </div>
+        <!-- Tag Form -->
+        <form action="/action" method="post">
+        <!-- tag fieldset -->
+        <fieldset>
+            <!-- fieldset 1 -->
+            <div>
+                <label for="name">Nama Lengkap</label>
+                <input id="name" type="text" placeholder="Masukan nama">
+            </div>
+
+            <!-- fieldset 2 -->
+            <div>
+                <label for="email">E-mail</label>
+                <input id="email" type="email" placeholder="Masukan e-mail">
+            </div>
+
+             <!-- Fieldset 3 -->
+            <div>
+                <label for="Handphone">No. Handphone</label>
+                <input id="Handphone" type="number" placeholder="08xxxxxxxxxx">
+            </div>
+
+              <!-- Fieldset 4 -->
+            <div>
+                <label for="Project">Jenis Produk</label>
+                <select name="Project" id="Project">
+                    <option value="1">Sabit</option>
+                    <option value="2">Pacul</option>
+                    <option value="3">Sekop</option>
+                    <option value="4">Ungkal</option>
+                    <option value="5">Perbaikan ringan</option>
+                    <option value="6">Perbaikan Sedang</option>
+                </select>
+            </div>
+
+                <!-- Fieldset 5 -->
+            <div>         
+                <label for="Brief">Order Details</label>
+                <textarea name="Brief" id="Order" placeholder="Catatan pesanan"></textarea>
+            </div>
+        </fieldset>
+        </div>
+    </main>
+<!--footer -->
+    <footer id="mainFooter" class="hero-footer container"></footer>
+    <script src="/function.js"></script>
+</body>
+</html>    
